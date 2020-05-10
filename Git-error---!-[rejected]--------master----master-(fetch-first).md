@@ -13,10 +13,10 @@ hint: (e.g., 'git pull ...') before pushing again.
 hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 
 
-git fetch origin master:tmp
-git rebase tmp
-git push origin HEAD:master
-git branch -D tmp    
+  git fetch origin master:tmp
+  git rebase tmp
+  git push origin HEAD:master
+  git branch -D tmp    
 
 
-https://stackoverflow.com/questions/28429819/rejected-master-master-fetch-first
+ Retirado de: (https://stackoverflow.com/questions/28429819/rejected-master-master-fetch-first)
